@@ -45,7 +45,7 @@ Before I opened a single pivot table, I wrote down six questions I actually care
 
 ---
 
-## Step 1 — Cleaning the Data
+## Step 1 Cleaning the Data
 
 Nothing dramatic here, but the cleaning step mattered. Nine rows had blank Quantity fields, which left their Revenue cells empty too. I found them by filtering the Revenue column for blanks and excluded them from my calculations rather than guessing what the values should have been.
 
@@ -55,7 +55,7 @@ I also noticed the unit prices had floating point issues (e.g. `74.989999...` in
 
 ---
 
-## Step 2 — Analysis (5 Pivot Tables)
+## Step 2 Analysis (5 Pivot Tables)
 
 ### Revenue by Month
 I expected a smooth curve. What I got was two clear spikes, April and November, with a surprisingly weak June sitting between them. That June gap feels like an untapped opportunity for a mid-year promotion.
